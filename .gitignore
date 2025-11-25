@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+interfaz/imagenes/*.png
+interfaz/imagenes/*.ico
